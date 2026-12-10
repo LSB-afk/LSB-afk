@@ -110,6 +110,10 @@
   진행 중 (2026 – 현재)
 - 🧪 **실험실특화창업 사업 · 선정**<br>
   진행 중 (2026.05 – 현재)
+- 🤖 **Build with Qwen: AutoRAG Hackathon 2026 · 본선 참가**<br>
+  RAG 서비스 개발과 AutoRAG 오픈소스 기여를 주제로 열린 해커톤 (2026.12.10) · [행사 안내](https://luma.com/pcd9sjr8)
+- 🥽 **CG&I × KAIST 2026 XR·AI 윈터스쿨·해커톤 · 본선 참가**<br>
+  AR 안경과 XR 헤드셋을 활용한 AI 프로토타입 개발 해커톤 (2026.11.21 – 2026.11.22) · [KAIST 행사 소식](https://meta.kaist.ac.kr/board/post/2389/?lang=ko)
 - 🤖 **GenAI Open Agent Hackathon 2026 · 수료**<br>
   GENAI.WORKS가 주최한 해커톤에 참가해 바이브코딩으로 AI 에이전트를 탐색·구현 (2026.10.22 – 2026.10.27)
 - 🎓 **KAIST ICISTS GRAFFITI · 수료**<br>
