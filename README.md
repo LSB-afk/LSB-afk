@@ -106,6 +106,10 @@
 
 ## 🌱 대외활동
 
+- 🤝 **ABC 프로젝트 멘토링 – 연구·R/D 과정**<br>
+  진행 중 (2026.11.25 – 현재) · [프로그램 안내](https://abcbootcamp.kr/abc_education/abc_education_detail/EDUA_000000127/)
+- 🎓 **한남대학교 AI 첨단산업 인재양성 부트캠프**<br>
+  진행 중 · [프로그램 안내](https://aibootcamp.hannam.ac.kr/community.html)
 - 🚀 **모두의창업 2기 · 2라운드 진출**<br>
   진행 중 (2026 – 현재)
 - 🧪 **실험실특화창업 사업 · 선정**<br>
